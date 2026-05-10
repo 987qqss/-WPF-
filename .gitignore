@@ -1,0 +1,15 @@
+﻿## .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+*.DotSettings
+*.userprefs
+
+## 数据库文件（如果不想上传测试数据）
+*.db
+
+## 其他
+packages/
+*.nupkg
