@@ -1,4 +1,4 @@
-﻿﻿﻿﻿using S7.Net;
+﻿﻿﻿﻿﻿﻿using S7.Net;
 using System;
 using System.ComponentModel.DataAnnotations;
 using System.Threading.Tasks;
